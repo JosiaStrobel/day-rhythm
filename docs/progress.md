@@ -18,5 +18,4 @@ Umsetzungsschritt 1 aus `docs/konzept.md`: Datenmodell und Monatsdatei (Format d
 
 ## Offen
 
-- Noch kein Git-Repo und kein GitHub-Repo
 - In Obsidian (Desktop und Tablet) noch nicht aktiviert/getestet
