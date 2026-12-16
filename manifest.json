@@ -1,0 +1,9 @@
+{
+	"id": "day-rhythm",
+	"name": "Day Rhythm",
+	"version": "0.1.0",
+	"minAppVersion": "1.13.0",
+	"description": "Track your morning and evening routine with one tap and see how you are doing.",
+	"author": "Josias Strobel",
+	"isDesktopOnly": false
+}
