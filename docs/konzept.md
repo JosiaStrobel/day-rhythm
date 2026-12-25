@@ -34,7 +34,7 @@ Frei einstellbare Liste von Schritten, jeweils mit Zeitpunkt. Standard (abgestim
 - **Tippen** auf einen Schritt = Zeitpunkt „jetzt“ speichern. Kurz danach „Undo“ (in der Notice bzw. am Schritt), falls verdrückt.
 - **Gedrückt halten** (bzw. Rechtsklick) = Menü: Uhrzeit von Hand setzen oder ändern, löschen. So lassen sich vergessene Schritte nachtragen.
 - Der nächste offene Schritt ist hervorgehoben; erledigte zeigen ihre Uhrzeit.
-- Große Trefferflächen, am Handy unten Platz wegen der Navigationsleiste (siehe CLAUDE.md, Muster „Navigationsleiste am Handy“).
+- Große Trefferflächen, am Handy unten Platz wegen der Navigationsleiste (siehe `docs/patterns.md`, Muster „Navigationsleiste am Handy“).
 - Vortag nachtragen: Datum in der Ansicht wechseln (← / →).
 
 ### Tagesgrenze
@@ -63,7 +63,7 @@ Frei einstellbare Liste von Schritten, jeweils mit Zeitpunkt. Standard (abgestim
 - Format (Vorschlag, in Schritt 1 festlegen): Frontmatter mit `schemaVersion`, Daten als Markdown-Tabelle im Text (eine Zeile pro Tag, eine Spalte pro Schritt-ID, Zellen `HH:MM`). Im Vault lesbar, in Git-Diffs gut zu verfolgen, auch für KI-Werkzeuge. Das Plugin schreibt die Datei selbst; Änderungen von Hand werden beim Lesen toleriert (unbekannte Spalten bleiben erhalten).
 - Uhrzeiten in lokaler Zeit `HH:MM`, Datum `YYYY-MM-DD` (logischer Tag nach Tagesgrenze).
 - Schreiben nur bei echter Änderung; Lesen pro Monat und gecacht.
-- Formatbeschreibung für KI nach `.ai-context/day-rhythm/format.md` (siehe CLAUDE.md).
+- Formatbeschreibung für KI nach `.ai-context/day-rhythm/format.md` (siehe `docs/patterns.md`).
 
 ## Einstellungen
 
